@@ -4,7 +4,7 @@ const shoes = [
   { id: 2, name: "Classic Oxford", cat: "Eleganți", price: 549, img: "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600" },
   { id: 3, name: "Urban Boot", cat: "Ghete", price: 459, img: "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=600" },
   { id: 4, name: "Mono Sneaker", cat: "Casual", price: 299, img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600" },
-  { id: 5, name: "Soft Loafer", cat: "Casual", price: 379, img: "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600" },
+  { id: 5, name: "Soft Loafer", cat: "Casual", price: 379, img: "https://bananarepublicfactory.gapfactory.com/webcontent/0060/890/879/cn60890879.jpg" },
   { id: 6, name: "Trail Pro", cat: "Sport", price: 429, img: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600" },
 ];
 
