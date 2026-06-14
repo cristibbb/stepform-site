@@ -1,0 +1,75 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #111; background: #fafafa; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* Header */
+.site-header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #eee; z-index: 10; }
+.nav { max-width: 1100px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+.logo { font-weight: 800; letter-spacing: 2px; font-size: 20px; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { font-size: 14px; color: #444; }
+.nav-links a:hover { color: #000; }
+.nav-auth { display: flex; gap: 12px; }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 8px; font-size: 14px; cursor: pointer; border: none; font-weight: 500; }
+.btn-outline { border: 1px solid #111; background: transparent; color: #111; }
+.btn-primary { background: #111; color: #fff; }
+.btn-primary:hover { background: #333; }
+
+/* Hero */
+.hero { max-width: 1100px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.hero h1 { font-size: 48px; line-height: 1.1; margin-bottom: 20px; }
+.hero p { font-size: 18px; color: #555; margin-bottom: 28px; }
+.hero img { border-radius: 16px; aspect-ratio: 4/3; object-fit: cover; }
+
+/* Sections */
+.section { max-width: 1100px; margin: 0 auto; padding: 60px 24px; }
+.section h2 { font-size: 32px; margin-bottom: 32px; }
+
+/* Grid */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06); transition: transform .2s; }
+.card:hover { transform: translateY(-4px); }
+.card img { aspect-ratio: 1; object-fit: cover; }
+.card-body { padding: 16px; }
+.card-body h3 { font-size: 16px; margin-bottom: 6px; }
+.card-body .price { font-weight: 700; color: #111; }
+.card-body .cat { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+
+/* Filters */
+.filters { display: flex; gap: 10px; margin-bottom: 24px; flex-wrap: wrap; }
+.filter { padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd; background: #fff; cursor: pointer; font-size: 14px; }
+.filter.active { background: #111; color: #fff; border-color: #111; }
+
+/* Forms */
+.form-wrap { max-width: 420px; margin: 60px auto; background: #fff; padding: 32px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.form-wrap h1 { font-size: 24px; margin-bottom: 8px; }
+.form-wrap .sub { color: #666; margin-bottom: 24px; font-size: 14px; }
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: 13px; margin-bottom: 6px; color: #444; }
+.field input, .field textarea { width: 100%; padding: 10px 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; font-family: inherit; }
+.field input:focus, .field textarea:focus { outline: none; border-color: #111; }
+.form-wrap .btn-primary { width: 100%; padding: 12px; }
+.form-foot { margin-top: 16px; text-align: center; font-size: 13px; color: #666; }
+.form-foot a { color: #111; font-weight: 500; }
+.msg { padding: 12px; background: #e6f7ec; color: #1b6e3a; border-radius: 8px; margin-bottom: 16px; font-size: 14px; }
+
+/* About */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.stat { background: #fff; padding: 24px; border-radius: 12px; text-align: center; }
+.stat .num { font-size: 32px; font-weight: 800; }
+.stat .lbl { color: #666; font-size: 14px; margin-top: 4px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid #eee; background: #fff; margin-top: 60px; }
+.footer-inner { max-width: 1100px; margin: 0 auto; padding: 24px; text-align: center; color: #888; font-size: 13px; }
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; padding: 40px 24px; }
+  .hero h1 { font-size: 32px; }
+  .grid, .stats { grid-template-columns: 1fr 1fr; }
+  .nav-links { display: none; }
+}
+
+.msg-error { background: #fee; color: #b00020; border: 1px solid #fbb; }
+.nav-user { font-size: 14px; color: #555; margin-right: 8px; }
